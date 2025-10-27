@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "A revamped version of the Tortured Hysteria addon.",
+    "name": "Tortured Hysteria Revamped",
+    "uuid": "f4f2a2e4-981c-4b3e-9b0e-2e2b0a4e3b1c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 17, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c2a2e7a9-9b7f-4f3e-8a0e-4e4b0a4e3b1c",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "d3a3e7a9-9b7f-4f3e-8a0e-4e4b0a4e3b1c",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.0.0-beta"
+    }
+  ]
+}
